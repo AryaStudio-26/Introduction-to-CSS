@@ -1,0 +1,28 @@
+/* global css */
+*{
+    font-size: 300px;
+    font-family: 500;
+}
+
+/* External Css */
+h3 {
+    color: bisque;
+}
+
+/* Element Sector */
+h4 {
+    color: rgb(102, 140, 150);
+
+}
+
+/* class selector */
+h5 {
+    color: rgb(135, 104, 137);
+
+}
+
+/* id selector */
+#myid {
+    color: rgb(158, 177, 124);
+}
+
